@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: rgb(212, 212, 212);
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    form{
+        background-color: white;
+        width: 500px;
+        padding: 50px;
+        border-radius: 15px;
+        box-shadow: 0px 10px 30px rgba("0, 0, 0, 0.1");
+    }
+    form label{
+        display: block;
+        color: #333;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    form input{
+        width: 100%;
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-bottom: 25px;
+        font-size: larger;
+        box-shadow: 2px 10px 8px rgba("0, 0, 0, 0.05");
+        outline: none;
+    }
+    form button{
+        width: 100%;
+        border: none;
+        background-color: rgb(46, 41, 41);
+        color: white;
+        height: 50px;
+        border-radius: 8px;
+        font-size: larger;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 15px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+    form button:hover{
+        background-color: #444;
+    }
+</style>
+<body>
+    <form>
+        <label for="fn">First Name</label>
+        <input type="text" placeholder="Ex: Jaya" id="fn">
+        <label for="sn">Last Name</label>
+        <input type="text" placeholder="Ex: Varthanan" id="sn">
+        <label for="em">Email Address</label>
+        <input type="email" placeholder=" Ex: jaya@gmail.com" id="em">
+        <label for="pa">Password</label>
+        <input type="password" placeholder=" Ex: ********" id="pa">
+        <label for="date">Date of Birth</label>
+        <input type="date"  id="date">
+        <button type="button" onclick="get()">Submit</button>
+    </form>
+</body>
+<script>
+    function get(){
+        var a = document.getElementById("fn").value;
+        var b = document.getElementById("sn").value;
+        var c = document.getElementById("em").value;
+        var d = document.getElementById("pa").value;
+        var e = document.getElementById("date").value;
+
+        localStorage.setItem("fn", a);
+        localStorage.setItem("sn", b);
+        localStorage.setItem("em", c);
+        localStorage.setItem("pa", d);
+        localStorage.setItem("date", e);
+
+        alert("data has been saved");
+    }
+</script>
+</html>

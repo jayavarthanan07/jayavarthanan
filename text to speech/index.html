@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background:linear-gradient(135deg,#0f2027, #203a43,#2c5364);
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: black;
+    }
+    #container{
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow:  0 4px 10px #14ffe9;
+        text-align: center;
+        max-width: 400px;
+        width: 100%;
+    }
+    h1{
+        font-size: 24px;
+        color: black;
+        margin-bottom: 20px;
+}
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #82f7ff;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    resize: none;
+}
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s 
+ease;
+}
+button:hover{
+    background-color:#0c529d ;
+}
+</style>
+<body>
+    <div id="container">
+        <h1>Text to Speech</h1>
+        <textarea  id="texttospeak" placeholder="Enter text..."></textarea>
+        <button onclick="speakText()">Speak</button>
+</div>
+</body>
+<script>
+    var speech = new SpeechSynthesisUtterance();
+    function speakText(){
+        var texttospeak = document.getElementById("texttospeak").value;
+        if(texttospeak.trim() !==""){
+            speech.text =texttospeak;
+            speech.rate =1;
+            speech.volume =5;
+            speech.pitch =1;
+            window.speechSynthesis.speak(speech);
+        } else{
+            alert("please enter some text")
+        }
+    }
+    
+</script>
+</html>

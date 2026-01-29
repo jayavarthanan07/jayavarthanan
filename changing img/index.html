@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    img{
+        width: 300px;
+        height: 300px;
+    }
+</style>
+<body>
+    <div>
+        <input type="text" placeholder="Enter Name" id="name">
+        <input type="text" placeholder="Enter img" id="source">
+        <input type="text" placeholder="Enter Bio" id="bio">
+        <button onclick="UpdateBio()"><b>Submit</b></button>
+    </div>
+    <div>
+        <h1 id="h1">Name</h1>
+        <img src="https://c.ndtvimg.com/2025-01/779p0q78_steve-smith-afp_625x300_29_January_25.jpg?im=FeatureCrop,algorithm=dnn,width=806,height=605" alt="" id="src">
+        <h1 id="h2">Bio</h1>
+    </div>
+    <script>
+        function UpdateBio(){
+           let name = document.getElementById("name").value;
+           let img = document.getElementById("source").value;
+           let bio = document.getElementById("bio").value;
+           document.getElementById("h1").innerHTML=name;
+           document.getElementById("src").src=img;
+           document.getElementById("h2").innerHTML=bio;
+          }
+        
+    </script>
+</body>
+</html>

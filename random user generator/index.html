@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Random user generator</h1>
+    <div>
+        
+        <div id="text">
+
+        </div>
+        <button onclick="fetchData()">Get user</button>
+    </div>
+    <script>
+        let usercontainer = document.getElementById('text');
+        async function fetchData() {
+         try{
+          let response = await fetch('https://randomuser.me/api/');
+          let data = await response.json();
+          let userdata = data.results[0];
+          let name = `${userdata.name.title} ${userdata.name.first} ${userdata.name.last}`
+          let image = userdata.picture.large;
+          usercontainer.innerHTML = ` <img src="${image}"> <h1> ${name} </h1> `
+         }   
+         catch(err){
+            console.log(err);
+         }
+        }
+    </script>
+</body>
+</html>

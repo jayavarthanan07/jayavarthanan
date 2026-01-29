@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    .main{
+        position: relative;
+        width: 100%;
+        height: 100vh;
+    }
+    .main img{
+        height: 100%;
+        width: 100%;
+        }
+    .s1{
+        position:absolute;
+        top: 20px;
+        left: 50px;
+    }    
+    .s1 img{
+        width: 250px;
+    }  
+    .s2{
+        position: absolute;
+        top: 220px;
+        left: 300px;
+        color: azure;
+        font-size: xx-large;
+        text-align: center;
+    }  
+    .s2 h1,p{
+        margin: 15px;
+    }
+    .s3{
+        position: absolute;
+        top: 550px;
+        left: 500px;
+    }
+    .s3 input{
+        width: 400px;
+        height: 40px;
+        background-color: rgb(78, 74, 74, 0.5);
+        color: azure;
+        border: 2px solid silver;
+        border-radius: 5px;
+    }
+    .s3 ::placeholder{
+        font-size: larger;
+        color: silver;
+        padding-left: 20px;
+    }
+    .s3 button{
+        width: 200px;
+        height: 50px;
+        background-color: rgb(200, 3, 3);
+        font-size: larger;
+        color: azure;
+        border: 2px solid silver;
+        border-radius: 5px;
+    }
+    .s4{
+        position: absolute;
+        top: 40px;
+        right: 150px;
+    }
+    .s4 select{
+        width: 100px;
+        height: 30px;
+        background-color: rgb(0, 0, 0, 0.2);
+        color: azure;
+        font-size: large;
+        border: 2px solid silver;
+        border-radius: 5px;
+    }
+    .s4 button{
+        width: 100px;
+        height: 30px;
+        background-color: rgb(252, 3, 3);
+        font-size: larger;
+        color: azure;
+        border: 2px solid silver;
+        border-radius: 5px;
+    }
+    .main2{
+        position: relative;
+        background-color: black;
+        width: 100%;
+        margin: 0;
+    }
+    .main2,h3,p{
+        margin: 0;
+    }
+    .m1{
+        position: relative;
+        width: 70%;
+        background-color: rgb(138, 43, 226, 0.5);
+        color: azure;
+        font-size: larger;
+        left: 15%;
+        height: 70px;
+        top: 40px;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+        }
+    .m1 :hover{
+        transform: scale(1.1);
+    }    
+    .m11{
+        position: absolute;
+        left: 0;
+    }
+    .m11 img{
+        width: 70px;
+    }
+    .m12{
+        position: absolute;
+        left: 200px;
+        top: 15px;
+    
+    }
+    .m13{
+        position: absolute  ;
+        right: 50px;
+        top: 25px;
+    }
+    .m13 button{
+        width: 100px;
+        height: 30px;
+        background-color: gray;
+        color: azure;
+        border-radius: 5px;
+     }
+     .m2{
+        position: relative;
+        width: 70%;
+        left: 15%;
+        top: 100px;
+     }
+     .m2 td{
+        padding-left: 15 px;
+     }
+     .r1{
+        position: relative;
+        
+     }
+     .r1 :hover{
+        transform: scale(1.1);
+     }
+     .r1 img{
+        width: 200px;
+        transition: transform 0.3s ease;
+        border-radius: 10px;
+     }
+     .r11{
+        position: absolute;
+        top: 110px;
+        right: 80px;
+     }
+</style>
+<body>
+    <div class="main">
+        <img src="https://cdn.wallpapersafari.com/24/74/zgeTuV.jpg" style="filter: brightness(40%);">
+        <div class="s1">
+            <img src="https://images.ctfassets.net/y2ske730sjqp/6bhPChRFLRxc17sR8jgKbe/6fa1c6e6f37acdc97ff635cf16ba6fb3/Logos-Readability-Netflix-logo.png" alt="">
+        </div>
+        <div class="s2">
+            <h1>Unlimited movies,</h1>
+            <h1>Tv Shows and more</h1>
+            <p>Starts at ₹149. Cancel anytime. </p>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+        </div>
+        <div class="s3">
+            <table>
+                <tr>
+                    <td><input type="email" placeholder="Email"></td>
+                    <td><button>Get Started ></button></td>
+                </tr>
+            </table>
+        </div>
+        <div class="s4">
+            <table>
+                <tr>
+                    <td>
+                        <select name="" id="">
+                            <option value="">English</option>
+                            <option value="">Tamil</option>
+                            <option value="">Hindi</option>
+                        </select>
+                    </td>
+                    <td><button>Sig In</button></td>
+                </tr>
+            </table>
+        </div>
+    
+    </div>
+    <div class="main2">
+     <div class="m1">
+        <div class="m11">
+            <img src="https://static.vecteezy.com/system/resources/previews/009/350/765/original/3d-food-icons-popcorn-big-size-png.png" alt="">
+        </div>
+        <div class="m12">
+            <h3>The Netflix you love for just US$6.99.</h3>
+            <p>Get our most affordable, advert-supported plan.</p>
+        </div>
+        <div class="m13"><button>Learn More</button></div>
+     </div>
+     <div class="m2">
+        <table>
+            <tr>
+                <td>
+                    <div class="r1">
+                        <img src="https://static.digit.in/OTT/v2/images/love-today-930119.jpg" alt="">
+                        <div class="r11">
+                            <img src="https://pngimg.com/d/number1_PNG14873.png " alt="">
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="r1">
+                        <img src="https://static.digit.in/OTT/v2/images/love-today-930119.jpg" alt="">
+                        <div class="r11">
+                            <img src="https://pngimg.com/d/number1_PNG14873.png " alt="">
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="r1">
+                        <img src="https://static.digit.in/OTT/v2/images/love-today-930119.jpg" alt="">
+                        <div class="r11">
+                            <img src="https://pngimg.com/d/number1_PNG14873.png " alt="">
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="r1">
+                        <img src="https://static.digit.in/OTT/v2/images/love-today-930119.jpg" alt="">
+                        <div class="r11">
+                            <img src="https://pngimg.com/d/number1_PNG14873.png " alt="">
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <div class="r1">
+                        <img src="https://static.digit.in/OTT/v2/images/love-today-930119.jpg" alt="">
+                        <div class="r11">
+                            <img src="https://pngimg.com/d/number1_PNG14873.png " alt="">
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+     </div>
+    </div>
+</body>
+</html>

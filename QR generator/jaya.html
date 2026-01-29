@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Generator</title>
+</head>
+<body>
+
+<div class="container">
+  <h1>QR Code Generator</h1>
+  <input type="text" id="text" placeholder="Enter text or URL">
+  <button onclick="generateQRCode()">Generate QR</button>
+  <div id="qrcode"></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" ></script>
+<script>
+function generateQRCode() {
+  const text = document.getElementById("text").value;
+  const qrcodecontainer = document.getElementById("qrcode");
+  qrcodecontainer.innerHTML = "";
+if (text.trim() !== "") {
+    new QRCode(qrcodecontainer, {text: text, width: 200,height: 200});
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  body{
+    background: royalblue;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  form{
+    width: 100%;
+    max-width: 400px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  input{
+    width:calc(100% - 20px);
+   padding: 10px;
+   margin-bottom: 15px;
+   border: 1px solid rgb(202, 188, 188);
+   border-radius: 4px;
+   box-sizing: border-box;
+  }
+  #su{
+    background-color: royalblue;
+    color: white;
+    border: none;
+    width: 100%;
+   padding: 15px 20px;
+   text-align: center;
+   border-radius: 5px;
+   font-size: larger;
+   cursor: pointer;
+  }
+  #su:hover{
+    background-color: rgb(34, 81, 220);
+  }
+  .sp{
+     color: red;
+  }
+</style>
+<body>
+    <form onsubmit=" return submitForm()">
+        <label for="na">Name :</label>
+        <br>
+        <input type="text"id="na" placeholder="Enter Name">
+        <br>
+        <span id="a1" class="sp"></span>
+        <br>
+        <label for="nu">Number :</label>
+        <br>
+        <input type="number" id="nu" placeholder="Enter Number">
+        <br>
+        <span id="a2" class="sp"></span>
+        <br>
+        <label for="ma">Email :</label>
+        <br>
+        <input type="Email" id="ma" placeholder="Enter Email">
+        <br>
+        <span id="a3" class="sp"></span>
+        <br>
+        <br>
+        <input type="submit" id="su">
+    </form>
+</body>
+<script>
+    function submitForm(){
+       let Name = document.getElementById("na").value;
+       let Number = document.getElementById("nu").value;
+       let Email = document.getElementById("ma").value;
+
+       if(Name==""){
+        document.getElementById("a1").innerHTML=" Name is required"
+        return false;
+       }
+       else{
+        document.getElementById("a1").innerHTML=""
+       }
+       if(Number==""){
+        document.getElementById('a2').innerHTML="Number is required "
+        return false;
+       }
+       else if(Number==isNaN){
+        document.getElementById('a2').innerHTML="Number Type is required"
+        return false;
+       }
+       else{
+         document.getElementById('a2').innerHTML=""
+       }
+       if(Email==""){
+        document.getElementById('a3').innerHTML="Email required"
+        return false;
+       }
+       else{
+         document.getElementById('a3').innerHTML=""
+       }
+       alert("Form Submit Successfully");
+       return true;
+    }
+</script>
+</html>
